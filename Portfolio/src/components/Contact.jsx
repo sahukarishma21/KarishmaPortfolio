@@ -141,11 +141,10 @@ export default function Contact() {
               </div>
               <a
                 href={`mailto:${personal.email}`}
-                className="text-sm sm:text-base font-bold text-slate-900 hover:text-indigo-600 transition-colors block mb-0.5"
+                className="text-sm sm:text-base font-bold text-slate-900 hover:text-indigo-600 transition-colors block"
               >
                 {personal.email}
               </a>
-              <p className="text-xs text-slate-500">Quick response within 24 hours.</p>
             </div>
 
             {/* Direct Phone Card */}
@@ -155,11 +154,10 @@ export default function Contact() {
               </span>
               <a
                 href={`tel:${personal.phone.replace(/\s+/g, '')}`}
-                className="text-sm sm:text-base font-bold text-slate-900 hover:text-indigo-600 transition-colors block mb-0.5"
+                className="text-sm sm:text-base font-bold text-slate-900 hover:text-indigo-600 transition-colors block"
               >
                 {personal.phoneDisplay}
               </a>
-              <p className="text-xs text-slate-500">Available Mon – Sat, 9 AM – 7 PM IST.</p>
             </div>
 
             {/* Social & Profiles Card */}
@@ -253,10 +251,9 @@ export default function Contact() {
                     <input
                       type="text"
                       required
-                      placeholder="e.g. Rahul Sharma"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="w-full px-3 py-2 rounded-lg bg-slate-50/80 border border-slate-300 text-slate-900 placeholder-slate-400 text-xs sm:text-sm focus:outline-none focus:border-indigo-600 focus:bg-white"
+                      className="w-full px-3 py-2 rounded-lg bg-slate-50/80 border border-slate-300 text-slate-900 text-xs sm:text-sm focus:outline-none focus:border-indigo-600 focus:bg-white"
                     />
                   </div>
                   <div>
@@ -264,10 +261,9 @@ export default function Contact() {
                     <input
                       type="email"
                       required
-                      placeholder="e.g. rahul@company.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full px-3 py-2 rounded-lg bg-slate-50/80 border border-slate-300 text-slate-900 placeholder-slate-400 text-xs sm:text-sm focus:outline-none focus:border-indigo-600 focus:bg-white"
+                      className="w-full px-3 py-2 rounded-lg bg-slate-50/80 border border-slate-300 text-slate-900 text-xs sm:text-sm focus:outline-none focus:border-indigo-600 focus:bg-white"
                     />
                   </div>
                 </div>
@@ -277,10 +273,9 @@ export default function Contact() {
                   <input
                     type="text"
                     required
-                    placeholder="e.g. Senior Frontend Opportunity / Project Inquiry"
                     value={formData.subject}
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                    className="w-full px-3 py-2 rounded-lg bg-slate-50/80 border border-slate-300 text-slate-900 placeholder-slate-400 text-xs sm:text-sm focus:outline-none focus:border-indigo-600 focus:bg-white"
+                    className="w-full px-3 py-2 rounded-lg bg-slate-50/80 border border-slate-300 text-slate-900 text-xs sm:text-sm focus:outline-none focus:border-indigo-600 focus:bg-white"
                   />
                 </div>
 
@@ -289,10 +284,9 @@ export default function Contact() {
                   <textarea
                     rows={4}
                     required
-                    placeholder="Hi Karishma, we would like to discuss..."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="w-full px-3 py-2 rounded-lg bg-slate-50/80 border border-slate-300 text-slate-900 placeholder-slate-400 text-xs sm:text-sm focus:outline-none focus:border-indigo-600 focus:bg-white resize-none"
+                    className="w-full px-3 py-2 rounded-lg bg-slate-50/80 border border-slate-300 text-slate-900 text-xs sm:text-sm focus:outline-none focus:border-indigo-600 focus:bg-white resize-none"
                   ></textarea>
                 </div>
 

@@ -7,7 +7,6 @@ import Projects from './components/Projects'
 import Skills from './components/Skills'
 import Education from './components/Education'
 import Contact from './components/Contact'
-import Footer from './components/Footer'
 import ResumeModal from './components/ResumeModal'
 import AnimatedBackground from './components/AnimatedBackground'
 
@@ -33,9 +32,6 @@ function App() {
         <Education />
         <Contact />
       </main>
-
-      {/* Footer */}
-      <Footer onOpenResume={() => setIsResumeOpen(true)} />
 
       {/* Printable / Executive Resume Modal */}
       <ResumeModal
